@@ -1,0 +1,22 @@
+services:
+  bot:
+    build: .
+    container_name: kerfus_bot
+    restart: always
+    command: python -m src.app
+    network_mode: "host"
+    environment:
+      - PYTHONUNBUFFERED=1
+    volumes:
+      - ./src:/app/src
+
+  web_server:
+    build: .
+    container_name: kerfus_web
+    restart: always
+    command: uvicorn src.web:app --host 0.0.0.0 --port 8000
+    network_mode: "host"
+    environment:
+      - PYTHONUNBUFFERED=1
+    volumes:
+      - ./src:/app/src
