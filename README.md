@@ -16,7 +16,7 @@ Telegram-бот и веб-сервер на Python для сокращения �
 ### 1. Клонирование проекта
 ```bash
 git clone [https://github.com/furor4/URL_Shortener_Bot.git](https://github.com/furor4/URL_Shortener_Bot.git)
-cd URL_Shortener
+cd URL_Shortener_Bot
 ```
 
 
