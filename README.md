@@ -41,4 +41,5 @@ docker compose up -d --build
 
 ### Контакты
 
-*   **_Telegram:_** https://t.me/virrologist
+*   **_Telegram разработчика:_** https://t.me/virrologist
+*   **_Telegram бота:_** https://t.me/kerfus_shortener_bot
