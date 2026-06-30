@@ -11,7 +11,7 @@ async def get_db():
     async with async_session() as session:
         yield session
 
-@app.get('/{short_id}')
+@app.api_route('/{short_id}', methods=["GET", "HEAD"])
 async def redirect_to_long_url(short_id: str, session: AsyncSession = Depends(get_db)):
     link = (await session.execute(select(Links).where(Links.short_id == short_id))).scalar_one_or_none()
 
