@@ -30,5 +30,5 @@ async def main():
 if __name__ == '__main__':
     try:
         asyncio.run(main())
-    except (KeyboardInterrupt, RuntimeError) as main_error:
+    except (KeyboardInterrupt, RuntimeError):
         print('Бот выключен.')
