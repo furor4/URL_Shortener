@@ -1,4 +1,4 @@
-# Kerfus URL Shortener
+# URL Shortener Bot
 
 Telegram-бот и веб-сервер на Python для сокращения ссылок со статистикой.
 
